@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejército Madera - Macros</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: 
+        linear-gradient(rgba(0, 40, 20, 0.7), rgba(0, 20, 10, 0.9)),
+        url('fondo.png') no-repeat center center fixed;
+        background-size: cover;
+        color: #fff;
+    }
+
+    header {
+        text-align: center;
+        padding: 30px 15px;
+        background: rgba(0,0,0,0.3);
+        border-bottom: 2px solid #3e7a5c;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+
+    header p {
+        margin-top: 8px;
+        color: #b8d8c8;
+        font-size: 1rem;
+    }
+
+    .contenedor {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .parrafo {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.1);
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .parrafo:hover {
+        background: rgba(255,255,255,0.1);
+        transform: scale(1.01);
+    }
+
+    .copiado {
+        background: #2e7d32 !important;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        font-size: 0.9rem;
+        color: #a5c5b5;
+        opacity: 0.7;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        .parrafo {
+            font-size: 0.95rem;
+            padding: 12px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ejército Madera</h1>
+    <p>Macros del Ejército de Madera</p>
+</header>
+
+<div class="contenedor">
+
+    <div class="parrafo">/me PRESENTA SU MÁXIMO RESPETO AL SR/SRA [RANGO] [NOMBRE], REPORTÁNDOSE FORMALMENTE.</div>
+    <div class="parrafo">/do ¡Taser! ¡Taser! Descarga eléctrica aplicada al individuo para su inmovilización y control de la situación.</div>
+    <div class="parrafo">/do ¡Fuego! Se responde en defensa propia o de personas en riesgo cercano.</div>
+    <div class="parrafo">/flobby 10-4 (Copiado, orden recibida)</div>
+    <div class="parrafo">/me Recuerde: acceso no autorizado, armas visibles o alterar el orden infringe normas. Podrá ser neutralizado si persiste. Retírese ahora.</div>
+    <div class="parrafo">/me Señor/a, habla [Rango] [Apellido] del Ejército Estatal. Zona restringida. Guarde sus armas y mantenga distancia de la entrada. ¿En qué puedo asistirle?</div>
+    <div class="parrafo">/me Ha sido identificado como posible miembro de pandilla. Mantenga las manos visibles y evite movimientos bruscos. Será sometido a verificación.</div>
+    <div class="parrafo">/me Zona restringida. Si no posee autorización, retírese de inmediato o será intervenido. (Advertencia 1)</div>
+    <div class="parrafo">/me Mantenga distancia de la entrada y manos visibles. El incumplimiento será considerado una amenaza. (Advertencia 2)</div>
+    <div class="parrafo">/me Última advertencia. Zona militar restringida. Cualquier incumplimiento será neutralizado. (Advertencia 3)</div>
+    <div class="parrafo">/flobby 10-8 [Abreviatura de rango] en servicio.</div>
+    <div class="parrafo">/flobby 10-7 [Abreviatura de rango] fuera de servicio.</div>
+    <div class="parrafo">/me No posee autorización. Dispone de 5 segundos para retirarse del área. Última orden.</div>
+    <div class="parrafo">/me 5...</div>
+    <div class="parrafo">/me 4...</div>
+    <div class="parrafo">/me 3...</div>
+    <div class="parrafo">/me 2...</div>
+    <div class="parrafo">/me 1...</div>
+    <div class="parrafo">/me 0. Amenaza confirmada, abran fuego.</div>
+    <div class="parrafo">/me Requisitos de ingreso: nivel 6, +18, dominio del español, sin infracciones ni afiliaciones ilegales, ni pertenecer a facción, micrófono funcional y nombre RP debe coincidir con Discord.</div>
+    <div class="parrafo">/flobby Solicito Código Verde para gestión de vehículo de misión diaria.</div>
+    <div class="parrafo">/flobby Solicito Código Verde para realizar guardia.</div>
+    <div class="parrafo">/do Control de identidad en curso. Presente documentación válida de inmediato.</div>
+    <div class="parrafo">/flobby 10-34 Delta 1. Perímetro asegurado, sin presencia de intrusos.</div>
+    <div class="parrafo">/flobby 10-34 Delta 2. Perímetro asegurado, sin presencia de intrusos.</div>
+    <div class="parrafo">/flobby 10-33: Presencia de intruso, alerta activa.</div>
+    <div class="parrafo">/flobby (FDB)</div>
+    <div class="parrafo">/flobby (RAB)</div>
+    <div class="parrafo">/flobby Código Gris. Fuera de servicio, de vacaciones.</div>
+    <div class="parrafo">/do Abre el maletero, equipa un arma autorizada para defensa personal. Actúa fuera de servicio ante posible amenaza.</div>
+    <div class="parrafo">/me ¡¡EJÉRCITO EN EL TOP!!</div>
+
+</div>
+
+<footer>
+    Sistema de macros tácticos | Click para copiar
+</footer>
+
+<script>
+    const parrafos = document.querySelectorAll('.parrafo');
+
+    parrafos.forEach(p => {
+        p.addEventListener('click', () => {
+            navigator.clipboard.writeText(p.innerText);
+
+            p.classList.add('copiado');
+
+            setTimeout(() => {
+                p.classList.remove('copiado');
+            }, 400);
+        });
+    });
+</script>
+
+</body>
+</html>
